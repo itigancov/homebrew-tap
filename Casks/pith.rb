@@ -1,8 +1,8 @@
 # Casks/pith.rb of itigancov/homebrew-tap. scripts/release.sh creates the cask from this template when the tap
 # has none, and later only rewrites `version` and `sha256`.
 cask "pith" do
-  version "0.1.0"
-  sha256 "12820f5ef5a362355e9d1e7de94a594b1bc4313f909ebd1aba7eafb748bedd42"
+  version "0.2.0"
+  sha256 "246232aa3062ef4956176dd1ef995812ff320082b9daf9f2b7ece663bef97128"
 
   url "https://github.com/itigancov/pith/releases/download/v#{version}/Pith-#{version}.zip"
   name "Pith"
